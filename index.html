@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | UGC Creator Portfolio</title>
+<meta name="description" content="UGC creator portfolio showcasing content creation work, brand collaborations, and services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#home" class="logo">Your Name</a>
+    <nav class="nav" id="nav">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <p class="eyebrow">UGC Creator &amp; Content Strategist</p>
+      <h1>Hi, I'm <span class="script">Your Name</span> —<br> I make content that sells.</h1>
+      <p class="hero-sub">I create scroll-stopping UGC for beauty, wellness &amp; lifestyle brands — the kind that feels like a recommendation from a friend, not an ad.</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Work With Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Brands Collaborated</span></div>
+        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Videos Delivered</span></div>
+        <div class="stat"><span class="stat-num">3.2M+</span><span class="stat-label">Views Generated</span></div>
+      </div>
+    </div>
+    <div class="hero-blob"></div>
+  </section>
+
+  <!-- LOGO STRIP -->
+  <section class="logo-strip">
+    <div class="container">
+      <p class="logo-strip-label">Trusted by brands like</p>
+      <div class="logo-row">
+        <span>BRAND ONE</span>
+        <span>BRAND TWO</span>
+        <span>BRAND THREE</span>
+        <span>BRAND FOUR</span>
+        <span>BRAND FIVE</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about-inner">
+      <div class="about-media">
+        <div class="about-photo-frame">
+          <img src="assets/images/profile-placeholder.svg" alt="Portrait of Your Name">
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">About Me</p>
+        <h2>The face (and voice) behind the content</h2>
+        <p>I'm a UGC creator based in [Your City], helping DTC and lifestyle brands turn everyday products into content people actually want to watch. My background in [your background, e.g. marketing / acting / storytelling] means every video is built to hook, hold, and convert.</p>
+        <p>I specialize in unboxings, testimonials, tutorials, and "get ready with me" style content — filmed on my phone, edited to feel authentic, and built for TikTok, Instagram Reels, and paid ad placements.</p>
+        <ul class="about-list">
+          <li>Skincare &amp; beauty</li>
+          <li>Health &amp; wellness</li>
+          <li>Home &amp; lifestyle products</li>
+          <li>Fashion &amp; accessories</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Let's Collaborate</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / PORTFOLIO -->
+  <section class="work" id="work">
+    <div class="container">
+      <p class="section-eyebrow center">My Work</p>
+      <h2 class="center">Content that stops the scroll</h2>
+      <p class="section-sub center">A selection of UGC videos and campaigns I've created for brand partners.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="beauty">Beauty</button>
+        <button class="filter-btn" data-filter="wellness">Wellness</button>
+        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+        <button class="filter-btn" data-filter="unboxing">Unboxing</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+
+        <div class="video-card" data-category="beauty">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-1.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Beauty</span>
+          </div>
+          <div class="video-info">
+            <h3>Skincare Routine Feature</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="unboxing">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-2.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Unboxing</span>
+          </div>
+          <div class="video-info">
+            <h3>First Impressions Unboxing</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="wellness">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-3.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Wellness</span>
+          </div>
+          <div class="video-info">
+            <h3>Daily Wellness Routine</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="lifestyle">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-4.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Lifestyle</span>
+          </div>
+          <div class="video-info">
+            <h3>A Day In My Life ft. [Product]</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="beauty">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-5.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Beauty</span>
+          </div>
+          <div class="video-info">
+            <h3>GRWM: [Product] Edition</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+        <div class="video-card" data-category="wellness">
+          <div class="video-thumb">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-6.svg">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="play-btn" aria-hidden="true">&#9658;</div>
+            <span class="video-tag">Wellness</span>
+          </div>
+          <div class="video-info">
+            <h3>Honest Product Review</h3>
+            <p>Brand: [Client Name]</p>
+          </div>
+        </div>
+
+      </div>
+      <p class="video-note">Replace the placeholder thumbnails and add your <code>.mp4</code> sources (or swap in embedded TikTok/Reels) to showcase real content.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-eyebrow center">Services</p>
+      <h2 class="center">How I can help your brand</h2>
+      <p class="section-sub center">Flexible packages designed for organic content and paid ad creative.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">01</div>
+          <h3>Single UGC Video</h3>
+          <p>One polished, ready-to-post video tailored to your brand's brief — perfect for testing a single hook or product angle.</p>
+          <p class="service-price">From $[XX]</p>
+        </div>
+        <div class="service-card featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-icon">02</div>
+          <h3>Content Bundle</h3>
+          <p>A batch of 3–5 videos covering multiple hooks, formats, and angles — great for A/B testing ad creative.</p>
+          <p class="service-price">From $[XXX]</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">03</div>
+          <h3>Monthly Retainer</h3>
+          <p>Ongoing monthly content creation for brands who need a consistent stream of fresh UGC and organic posts.</p>
+          <p class="service-price">From $[XXX]/mo</p>
+        </div>
+      </div>
+
+      <div class="services-extra">
+        <div class="extra-item"><strong>Usage &amp; Whitelisting</strong><span>Available for paid social &amp; spark ads</span></div>
+        <div class="extra-item"><strong>Turnaround</strong><span>3–5 business days</span></div>
+        <div class="extra-item"><strong>Revisions</strong><span>1 round included</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow center">Testimonials</p>
+      <h2 class="center">What brands are saying</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p class="quote">"Working with [Your Name] was seamless from brief to delivery. The content felt so authentic, it outperformed our in-house ads."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Marketing Lead</span>
+            <span class="author-company">[Brand Name]</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="quote">"Fast turnaround, great communication, and the videos genuinely looked like content our customers would make themselves."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Founder</span>
+            <span class="author-company">[Brand Name]</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="quote">"We saw a noticeable lift in CTR after swapping our ad creative for her UGC videos. Already booked her for our next campaign."</p>
+          <div class="testimonial-author">
+            <span class="author-name">Paid Social Manager</span>
+            <span class="author-company">[Brand Name]</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-text">
+        <p class="section-eyebrow">Get In Touch</p>
+        <h2>Let's create something your audience won't scroll past.</h2>
+        <p>Tell me a bit about your brand and what you're looking for — I typically reply within 1–2 business days.</p>
+        <div class="contact-links">
+          <a href="mailto:you@example.com">you@example.com</a>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="TikTok">TikTok</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label for="brand">Brand / Company</label>
+          <input type="text" id="brand" name="brand">
+        </div>
+        <div class="form-row">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; <span id="year"></span> Your Name. All rights reserved.</span>
+    <span>Made for creators, by creators.</span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
