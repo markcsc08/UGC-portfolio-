@@ -4,10 +4,20 @@ A single-page static portfolio site for a UGC (User Generated Content) creator. 
 
 ## Structure
 
-- `index.html` — page markup and content
-- `assets/css/styles.css` — all styling (warm blush/terracotta palette, Fraunces + Inter fonts)
-- `assets/js/main.js` — mobile nav toggle, portfolio filtering, video play/pause, contact form handling
+- `index.html` — page markup and content (About, What I Create, Why Work With Me, Work/portfolio, Services, Testimonials, Contact)
+- `assets/css/styles.css` — all styling: neutral off-white/grey palette with a soft lavender accent, Archivo Black (headlines) + Mrs Saint Delafield (script accents) + Inter (body)
+- `assets/js/main.js` — mobile nav toggle, scroll-reveal animations, animated stat counters, parallax hero blobs, portfolio filtering, phone-mockup video play/pause, contact form handling
 - `assets/images/` — placeholder profile photo and video thumbnails (replace with real assets)
+
+## Visual effects
+
+- Scroll-triggered fade/slide-up reveals on every section (`.reveal` + `IntersectionObserver`)
+- Animated count-up hero stats when they scroll into view
+- Subtle parallax on the hero's decorative blobs
+- Marquee-scrolling brand logo strip
+- Phone-mockup video cards with a pulsing play button and reel-style progress bar
+- Hover lift/tilt on cards, icon-circle fill transitions, and animated nav underline
+- Respects `prefers-reduced-motion`
 
 ## Customizing
 

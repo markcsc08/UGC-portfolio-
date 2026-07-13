@@ -7,21 +7,49 @@
 <meta name="description" content="UGC creator portfolio showcasing content creation work, brand collaborations, and services.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Mrs+Saint+Delafield&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
-<div class="noise-overlay"></div>
+<!-- Icon sprite -->
+<svg style="display:none">
+  <defs>
+    <symbol id="i-mappin" viewBox="0 0 24 24"><path d="M12 21s7-7.58 7-12a7 7 0 10-14 0c0 4.42 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2-7 4 14 2-7h6"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 8h12v6a4 4 0 01-4 4H8a4 4 0 01-4-4V8z"/><path d="M16 9h1.5a2.5 2.5 0 010 5H16"/><path d="M6 3v2M10 3v2M14 3v2"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M12 4 2 9l10 5 10-5-10-5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.5-9C1 8 2 4.5 5.5 4c2-.3 4 .8 5 2.3C11.5 4.8 13.5 3.7 15.5 4 19 4.5 20 8 19.5 12c-2.5 4.4-7.5 9-7.5 9z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M21 16l-5-5-4 4-2-2-6 6"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18c1 0 1.5-.5 1.5-1.2 0-.6-.4-1-.4-1.6 0-.7.6-1.2 1.3-1.2H16a4 4 0 004-4c0-5.5-3.6-10-8-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="9" cy="7.5" r="1"/><circle cx="14" cy="7" r="1"/><circle cx="16.5" cy="10.5" r="1"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1116 0 8 8 0 01-12.9 6.3L4 20l1.7-3.4A7.96 7.96 0 014 12z"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l1.5 5-2.5 2a12 12 0 006 6l2-2.5 5 1.5v3a2 2 0 01-2.2 2A17 17 0 014 5.2 2 2 0 016 3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v10.5a3.5 3.5 0 11-3.5-3.5"/><path d="M14 6a4 4 0 004 4"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M11 9.5l4 2.5-4 2.5v-5z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8V4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </defs>
+</svg>
+
+<div class="grain"></div>
 
 <header class="site-header" id="header">
   <div class="container header-inner">
     <a href="#home" class="logo">Your Name</a>
     <nav class="nav" id="nav">
       <a href="#about">About</a>
+      <a href="#style">What I Create</a>
       <a href="#work">Work</a>
       <a href="#services">Services</a>
-      <a href="#testimonials">Testimonials</a>
       <a href="#contact" class="nav-cta">Let's Talk</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
@@ -34,57 +62,147 @@
 
   <!-- HERO -->
   <section class="hero" id="home">
+    <div class="blob blob-a" data-parallax="0.15"></div>
+    <div class="blob blob-b" data-parallax="0.08"></div>
+    <span class="deco-plus deco-plus-a"><svg class="icon"><use href="#i-plus"/></svg></span>
+    <span class="deco-dots"></span>
+
     <div class="container hero-inner">
-      <p class="eyebrow">UGC Creator &amp; Content Strategist</p>
-      <h1>Hi, I'm <span class="script">Your Name</span> —<br> I make content that sells.</h1>
-      <p class="hero-sub">I create scroll-stopping UGC for beauty, wellness &amp; lifestyle brands — the kind that feels like a recommendation from a friend, not an ad.</p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">View My Work</a>
-        <a href="#contact" class="btn btn-outline">Work With Me</a>
+      <p class="eyebrow reveal">UGC Creator &amp; Content Strategist</p>
+      <h1 class="hero-title">
+        <span class="reveal reveal-1">YOUR</span>
+        <span class="reveal reveal-2">NAME</span>
+        <span class="script hero-script reveal reveal-3">Surname</span>
+      </h1>
+
+      <div class="hero-row">
+        <div class="hero-photo reveal reveal-3">
+          <img src="assets/images/profile-placeholder.svg" alt="Portrait of Your Name">
+          <span class="hero-tag">UGC &amp; Content Creator</span>
+        </div>
+        <div class="hero-copy reveal reveal-4">
+          <p class="hero-sub">I create scroll-stopping UGC for beauty, wellness &amp; lifestyle brands — the kind that feels like a recommendation from a friend, not an ad.</p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Work With Me</a>
+          </div>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Brands Collaborated</span></div>
-        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Videos Delivered</span></div>
-        <div class="stat"><span class="stat-num">3.2M+</span><span class="stat-label">Views Generated</span></div>
+
+      <div class="hero-stats reveal reveal-5">
+        <div class="stat"><span class="stat-num" data-count="50" data-suffix="+">0</span><span class="stat-label">Brands Collaborated</span></div>
+        <div class="stat"><span class="stat-num" data-count="120" data-suffix="+">0</span><span class="stat-label">Videos Delivered</span></div>
+        <div class="stat"><span class="stat-num" data-count="3.2" data-suffix="M+" data-decimal="1">0</span><span class="stat-label">Views Generated</span></div>
       </div>
     </div>
-    <div class="hero-blob"></div>
   </section>
 
   <!-- LOGO STRIP -->
   <section class="logo-strip">
-    <div class="container">
-      <p class="logo-strip-label">Trusted by brands like</p>
-      <div class="logo-row">
-        <span>BRAND ONE</span>
-        <span>BRAND TWO</span>
-        <span>BRAND THREE</span>
-        <span>BRAND FOUR</span>
-        <span>BRAND FIVE</span>
+    <p class="logo-strip-label">Trusted by brands like</p>
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>BRAND ONE</span><span>BRAND TWO</span><span>BRAND THREE</span><span>BRAND FOUR</span><span>BRAND FIVE</span>
+        <span>BRAND ONE</span><span>BRAND TWO</span><span>BRAND THREE</span><span>BRAND FOUR</span><span>BRAND FIVE</span>
       </div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section class="about" id="about">
-    <div class="container about-inner">
-      <div class="about-media">
-        <div class="about-photo-frame">
-          <img src="assets/images/profile-placeholder.svg" alt="Portrait of Your Name">
+    <div class="container">
+      <p class="script center-script reveal">discover</p>
+      <h2 class="display-heading center reveal">About Me</h2>
+      <div class="heading-rule reveal"></div>
+
+      <p class="about-intro reveal">Hey! My name is <span class="script accent-script">Your Name</span> <span class="about-intro-note">(if you didn't already know)</span>. Here's a little bit about me.</p>
+
+      <div class="fact-grid reveal">
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-mappin"/></svg></span><div><span class="fact-label">Based In</span><span class="fact-value">[Your City]</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-zap"/></svg></span><div><span class="fact-label">Vibe</span><span class="fact-value">[Your Age] years old</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-activity"/></svg></span><div><span class="fact-label">Fitness</span><span class="fact-value">[Your Interest]</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-coffee"/></svg></span><div><span class="fact-label">In The Kitchen</span><span class="fact-value">[Your Interest]</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-snow"/></svg></span><div><span class="fact-label">Outdoors</span><span class="fact-value">[Your Interest]</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-bag"/></svg></span><div><span class="fact-label">Obsessions</span><span class="fact-value">beauty &amp; fashion</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-camera"/></svg></span><div><span class="fact-label">Creative Work</span><span class="fact-value">content creator</span></div></div>
+        <div class="fact"><span class="fact-icon"><svg class="icon"><use href="#i-grad"/></svg></span><div><span class="fact-label">Studying</span><span class="fact-value">[Your Field]</span></div></div>
+      </div>
+
+      <blockquote class="pull-quote reveal">
+        <span class="quote-mark">&#8220;</span>
+        I enjoy creating engaging and captivating content that connects brands to their audience.
+      </blockquote>
+      <p class="signature reveal">Your Name</p>
+    </div>
+  </section>
+
+  <!-- WHAT I CREATE -->
+  <section class="content-style" id="style">
+    <div class="container">
+      <p class="script center-script reveal">what I create</p>
+      <h2 class="display-heading center reveal">Content Style</h2>
+      <div class="heading-rule reveal"></div>
+
+      <div class="style-grid">
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-bag"/></svg></span>
+          <h3>Unboxings</h3>
+          <p>Aesthetic product reveals that build anticipation and showcase packaging details.</p>
+        </div>
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-sparkles"/></svg></span>
+          <h3>Get Ready With Me</h3>
+          <p>Beauty and skincare routines that seamlessly integrate products into everyday moments.</p>
+        </div>
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-coffee"/></svg></span>
+          <h3>Lifestyle &amp; Day-In-The-Life</h3>
+          <p>Authentic, relatable content that naturally weaves products into daily routines.</p>
+        </div>
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-camera"/></svg></span>
+          <h3>Product Photography</h3>
+          <p>Clean, editorial-quality flat lays and styled product shots for brand feeds.</p>
+        </div>
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-palette"/></svg></span>
+          <h3>Aesthetic B-Roll</h3>
+          <p>Visually stunning supplementary footage perfect for ads, reels, and brand storytelling.</p>
+        </div>
+        <div class="style-card reveal">
+          <span class="style-icon"><svg class="icon"><use href="#i-trending"/></svg></span>
+          <h3>Progress &amp; Results</h3>
+          <p>Authentic before-and-after journeys documenting how a product performs over time.</p>
         </div>
       </div>
-      <div class="about-content">
-        <p class="section-eyebrow">About Me</p>
-        <h2>The face (and voice) behind the content</h2>
-        <p>I'm a UGC creator based in [Your City], helping DTC and lifestyle brands turn everyday products into content people actually want to watch. My background in [your background, e.g. marketing / acting / storytelling] means every video is built to hook, hold, and convert.</p>
-        <p>I specialize in unboxings, testimonials, tutorials, and "get ready with me" style content — filmed on my phone, edited to feel authentic, and built for TikTok, Instagram Reels, and paid ad placements.</p>
-        <ul class="about-list">
-          <li>Skincare &amp; beauty</li>
-          <li>Health &amp; wellness</li>
-          <li>Home &amp; lifestyle products</li>
-          <li>Fashion &amp; accessories</li>
-        </ul>
-        <a href="#contact" class="btn btn-primary">Let's Collaborate</a>
+    </div>
+  </section>
+
+  <!-- WHY WORK WITH ME -->
+  <section class="why">
+    <span class="deco-amp">&amp;</span>
+    <div class="container">
+      <p class="script center-script reveal">let's collaborate</p>
+      <h2 class="display-heading center reveal">Why Work With Me</h2>
+      <div class="heading-rule reveal"></div>
+
+      <div class="why-grid">
+        <div class="why-item reveal">
+          <span class="why-icon"><svg class="icon"><use href="#i-trending"/></svg></span>
+          <div><h3>Content That Performs</h3><p>Content crafted with platform algorithms in mind — optimised for engagement, reach, and conversions while still feeling natural and relatable.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-icon"><svg class="icon"><use href="#i-message"/></svg></span>
+          <div><h3>Seamless Collaboration</h3><p>Efficient workflow from concept to delivery. I respect deadlines and maintain clear, consistent communication throughout every project.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-icon"><svg class="icon"><use href="#i-heart"/></svg></span>
+          <div><h3>Easy To Work With</h3><p>Professional, responsive, and adaptable. I take feedback on board and aim to make the content creation process smooth and stress-free.</p></div>
+        </div>
+        <div class="why-item reveal">
+          <span class="why-icon"><svg class="icon"><use href="#i-package"/></svg></span>
+          <div><h3>Ready-To-Use Assets</h3><p>High-quality content delivered in brand-ready formats, suitable for both organic posting and paid advertising.</p></div>
+        </div>
       </div>
     </div>
   </section>
@@ -92,139 +210,113 @@
   <!-- WORK / PORTFOLIO -->
   <section class="work" id="work">
     <div class="container">
-      <p class="section-eyebrow center">My Work</p>
-      <h2 class="center">Content that stops the scroll</h2>
-      <p class="section-sub center">A selection of UGC videos and campaigns I've created for brand partners.</p>
+      <p class="script center-script reveal">portfolio</p>
+      <h2 class="display-heading center reveal">My Work</h2>
+      <div class="heading-rule reveal"></div>
 
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="beauty">Beauty</button>
-        <button class="filter-btn" data-filter="wellness">Wellness</button>
-        <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
-        <button class="filter-btn" data-filter="unboxing">Unboxing</button>
+      <div class="work-subhead reveal">
+        <span>Video Content</span>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="beauty">Beauty</button>
+          <button class="filter-btn" data-filter="wellness">Wellness</button>
+          <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+          <button class="filter-btn" data-filter="unboxing">Unboxing</button>
+        </div>
       </div>
 
-      <div class="video-grid" id="videoGrid">
+      <div class="phone-grid" id="videoGrid">
 
-        <div class="video-card" data-category="beauty">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-1.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Beauty</span>
+        <div class="phone-card reveal" data-category="beauty">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-1.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>Skincare Routine Feature</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">Skincare Routine Feature</p>
         </div>
 
-        <div class="video-card" data-category="unboxing">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-2.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Unboxing</span>
+        <div class="phone-card reveal" data-category="unboxing">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-2.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>First Impressions Unboxing</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">First Impressions Unboxing</p>
         </div>
 
-        <div class="video-card" data-category="wellness">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-3.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Wellness</span>
+        <div class="phone-card reveal" data-category="wellness">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-3.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>Daily Wellness Routine</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">Daily Wellness Routine</p>
         </div>
 
-        <div class="video-card" data-category="lifestyle">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-4.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Lifestyle</span>
+        <div class="phone-card reveal" data-category="lifestyle">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-4.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>A Day In My Life ft. [Product]</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">A Day In My Life ft. [Product]</p>
         </div>
 
-        <div class="video-card" data-category="beauty">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-5.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Beauty</span>
+        <div class="phone-card reveal" data-category="beauty">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-5.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>GRWM: [Product] Edition</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">GRWM: [Product] Edition</p>
         </div>
 
-        <div class="video-card" data-category="wellness">
-          <div class="video-thumb">
-            <video muted loop playsinline poster="assets/images/thumb-placeholder-6.svg">
-              <source src="" type="video/mp4">
-            </video>
-            <div class="play-btn" aria-hidden="true">&#9658;</div>
-            <span class="video-tag">Wellness</span>
+        <div class="phone-card reveal" data-category="wellness">
+          <div class="phone-frame">
+            <video muted loop playsinline poster="assets/images/thumb-placeholder-6.svg"><source src="" type="video/mp4"></video>
+            <button class="phone-play" aria-label="Play video"><svg class="icon"><use href="#i-play"/></svg></button>
+            <div class="phone-progress"><span></span></div>
           </div>
-          <div class="video-info">
-            <h3>Honest Product Review</h3>
-            <p>Brand: [Client Name]</p>
-          </div>
+          <p class="phone-caption">Honest Product Review</p>
         </div>
 
       </div>
-      <p class="video-note">Replace the placeholder thumbnails and add your <code>.mp4</code> sources (or swap in embedded TikTok/Reels) to showcase real content.</p>
+      <p class="video-note reveal">Replace the placeholder thumbnails and add your <code>.mp4</code> sources (or swap in embedded TikTok/Reels) to showcase real content.</p>
     </div>
   </section>
 
   <!-- SERVICES -->
   <section class="services" id="services">
     <div class="container">
-      <p class="section-eyebrow center">Services</p>
-      <h2 class="center">How I can help your brand</h2>
-      <p class="section-sub center">Flexible packages designed for organic content and paid ad creative.</p>
+      <p class="script center-script reveal">rates</p>
+      <h2 class="display-heading center reveal">How I Can Help Your Brand</h2>
+      <div class="heading-rule reveal"></div>
+      <p class="section-sub center reveal">Flexible packages designed for organic content and paid ad creative.</p>
 
       <div class="services-grid">
-        <div class="service-card">
-          <div class="service-icon">01</div>
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
           <h3>Single UGC Video</h3>
           <p>One polished, ready-to-post video tailored to your brand's brief — perfect for testing a single hook or product angle.</p>
           <p class="service-price">From $[XX]</p>
         </div>
-        <div class="service-card featured">
+        <div class="service-card featured reveal">
           <div class="service-badge">Most Popular</div>
-          <div class="service-icon">02</div>
+          <div class="service-num">02</div>
           <h3>Content Bundle</h3>
           <p>A batch of 3–5 videos covering multiple hooks, formats, and angles — great for A/B testing ad creative.</p>
           <p class="service-price">From $[XXX]</p>
         </div>
-        <div class="service-card">
-          <div class="service-icon">03</div>
+        <div class="service-card reveal">
+          <div class="service-num">03</div>
           <h3>Monthly Retainer</h3>
           <p>Ongoing monthly content creation for brands who need a consistent stream of fresh UGC and organic posts.</p>
           <p class="service-price">From $[XXX]/mo</p>
         </div>
       </div>
 
-      <div class="services-extra">
+      <div class="services-extra reveal">
         <div class="extra-item"><strong>Usage &amp; Whitelisting</strong><span>Available for paid social &amp; spark ads</span></div>
         <div class="extra-item"><strong>Turnaround</strong><span>3–5 business days</span></div>
         <div class="extra-item"><strong>Revisions</strong><span>1 round included</span></div>
@@ -235,30 +327,22 @@
   <!-- TESTIMONIALS -->
   <section class="testimonials" id="testimonials">
     <div class="container">
-      <p class="section-eyebrow center">Testimonials</p>
-      <h2 class="center">What brands are saying</h2>
+      <p class="script center-script reveal">kind words</p>
+      <h2 class="display-heading center reveal">What Brands Are Saying</h2>
+      <div class="heading-rule reveal"></div>
 
       <div class="testimonial-grid">
-        <div class="testimonial-card">
+        <div class="testimonial-card reveal">
           <p class="quote">"Working with [Your Name] was seamless from brief to delivery. The content felt so authentic, it outperformed our in-house ads."</p>
-          <div class="testimonial-author">
-            <span class="author-name">Marketing Lead</span>
-            <span class="author-company">[Brand Name]</span>
-          </div>
+          <div class="testimonial-author"><span class="author-name">Marketing Lead</span><span class="author-company">[Brand Name]</span></div>
         </div>
-        <div class="testimonial-card">
+        <div class="testimonial-card reveal">
           <p class="quote">"Fast turnaround, great communication, and the videos genuinely looked like content our customers would make themselves."</p>
-          <div class="testimonial-author">
-            <span class="author-name">Founder</span>
-            <span class="author-company">[Brand Name]</span>
-          </div>
+          <div class="testimonial-author"><span class="author-name">Founder</span><span class="author-company">[Brand Name]</span></div>
         </div>
-        <div class="testimonial-card">
+        <div class="testimonial-card reveal">
           <p class="quote">"We saw a noticeable lift in CTR after swapping our ad creative for her UGC videos. Already booked her for our next campaign."</p>
-          <div class="testimonial-author">
-            <span class="author-name">Paid Social Manager</span>
-            <span class="author-company">[Brand Name]</span>
-          </div>
+          <div class="testimonial-author"><span class="author-name">Paid Social Manager</span><span class="author-company">[Brand Name]</span></div>
         </div>
       </div>
     </div>
@@ -266,22 +350,33 @@
 
   <!-- CONTACT -->
   <section class="contact" id="contact">
-    <div class="container contact-inner">
-      <div class="contact-text">
-        <p class="section-eyebrow">Get In Touch</p>
-        <h2>Let's create something your audience won't scroll past.</h2>
-        <p>Tell me a bit about your brand and what you're looking for — I typically reply within 1–2 business days.</p>
-        <div class="contact-links">
-          <a href="mailto:you@example.com">you@example.com</a>
-          <div class="social-links">
-            <a href="#" aria-label="Instagram">Instagram</a>
-            <a href="#" aria-label="TikTok">TikTok</a>
-            <a href="#" aria-label="LinkedIn">LinkedIn</a>
-          </div>
-        </div>
+    <span class="deco-amp deco-amp-2">&amp;</span>
+    <div class="container">
+      <p class="script center-script reveal">let's create together</p>
+      <h2 class="display-heading center reveal">Get In Touch</h2>
+      <div class="heading-rule reveal"></div>
+      <p class="section-sub center reveal">Available for UGC campaigns, brand photography, and content creation worldwide. Let's discuss how we can work together to bring your brand's vision to life.</p>
+
+      <div class="contact-icons reveal">
+        <a href="mailto:you@example.com" class="contact-icon-btn">
+          <span class="icon-circle"><svg class="icon"><use href="#i-mail"/></svg></span>
+          <span>you@example.com</span>
+        </a>
+        <span class="contact-divider"></span>
+        <a href="tel:+10000000000" class="contact-icon-btn">
+          <span class="icon-circle"><svg class="icon"><use href="#i-phone"/></svg></span>
+          <span>[Your Phone Number]</span>
+        </a>
       </div>
 
-      <form class="contact-form" id="contactForm">
+      <p class="follow-label reveal">Follow Along</p>
+      <div class="social-row reveal">
+        <a href="#" aria-label="Instagram" class="icon-circle"><svg class="icon"><use href="#i-instagram"/></svg></a>
+        <a href="#" aria-label="TikTok" class="icon-circle"><svg class="icon"><use href="#i-tiktok"/></svg></a>
+        <a href="#" aria-label="YouTube" class="icon-circle"><svg class="icon"><use href="#i-youtube"/></svg></a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
         <div class="form-row">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" required>
@@ -294,11 +389,11 @@
           <label for="brand">Brand / Company</label>
           <input type="text" id="brand" name="brand">
         </div>
-        <div class="form-row">
+        <div class="form-row form-row-full">
           <label for="message">Project Details</label>
           <textarea id="message" name="message" rows="4" required></textarea>
         </div>
-        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <button type="submit" class="btn btn-primary">Send Message</button>
         <p class="form-note" id="formNote"></p>
       </form>
     </div>
@@ -307,10 +402,8 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <span>&copy; <span id="year"></span> Your Name. All rights reserved.</span>
-    <span>Made for creators, by creators.</span>
-  </div>
+  <p class="script footer-script">Your Name</p>
+  <p class="footer-copy">&copy; <span id="year"></span> Your Name. All rights reserved.</p>
 </footer>
 
 <script src="assets/js/main.js"></script>
